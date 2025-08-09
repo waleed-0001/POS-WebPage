@@ -1,0 +1,122 @@
+[
+    {
+        "ID": 1,
+        "loc":"images/1.jpg",
+        "Category":"BBQ",
+        "Name":"Chiken Kebab",
+        "Desc":"Fresh barbeque chicken Kebabas",
+        "Price":"2.99"
+    },
+    {
+        "ID": 2,
+        "loc":"images/2.jpg",
+        "Category":"Meat",
+        "Name":"Lamb chops",
+        "Desc":"Freshly made Lamb chops",
+        "Price":"6.99"
+    },
+    {
+        "ID": 3,
+        "loc":"images/3.jpg",
+        "Category":"Salad",
+        "Name":"Fruit Salad",
+        "Desc":"Fresh Fruit Salad",
+        "Price":"18.99"
+    },
+    {
+        "ID": 4,
+        "Category":"Salad",
+        "loc":"images/4.jpg",
+        "Name":"Russian Salad",
+        "Desc":"Fresh Russian Salad",
+        "Price":"10.99"
+    },
+    {
+        "ID": 5,
+        "loc":"images/5.jpg",
+        "Category":"FastFood",
+        "Name":"Chicken Fillet Burger",
+        "Desc":"Fresh Chicken Fillet Burger",
+        "Price":"5.99"
+    },
+    {
+        "ID": 6,
+        "loc":"images/6.jpg",
+        "Category":"FastFood",
+        "Name":"Steak Burger",
+        "Desc":"Fresh Steak Burger with Fries",
+        "Price":"8.99"
+    },
+    {
+        "ID": 7,
+        "loc":"images/7.jpg",
+        "Category":"Meat",
+        "Name":"Shrimp Soup",
+        "Desc":"Fresh Shrimp Soup",
+        "Price":"9.99"
+    },
+    {
+        "ID": 8,
+        "loc":"images/8.jpg",
+        "Category":"BBQ",
+        "Name":"Chiken Patty Burger",
+        "Desc":"Fresh Chicken Steak Burger with Fries",
+        "Price":"6.99"
+    },
+    {
+        "ID": 9,
+        "loc":"images/9.jpg",
+        "Category":"BBQ",
+        "Name":"Chiken Tikka",
+        "Desc":"Fresh barbeque chicken Tikka",
+        "Price":"5.99"
+    },
+    {
+        "ID": 10,
+        "loc":"images/10.jpg",
+        "Category":"BBQ",
+        "Name":"Chiken Shawarma",
+        "Desc":"Fresh barbeque chicken Shawarma",
+        "Price":"8.99"
+    },
+    {
+        "ID": 11,
+        "loc":"images/11.jpg",
+        "Category":"BBQ",
+        "Name":"Chiken Leg piece",
+        "Desc":"Fresh barbeque chicken Leg piece",
+        "Price":"9.99"
+    },
+    {
+        "ID": 12,
+        "loc":"images/12.jpg",
+        "Category":"Meat",
+        "Name":"Fish soup",
+        "Desc":"Fresh Salmon soup",
+        "Price":"11.99"
+    },
+    {
+        "ID": 13,
+        "loc":"images/13.jpg",
+        "Category":"Meat",
+        "Name":"Fried Sushi",
+        "Desc":"Fresh Fried Sushi",
+        "Price":"11.99"
+    },
+    {
+        "ID": 14,
+        "loc":"images/14.jpg",
+        "Category":"Meat",
+        "Name":"Grilled Sausages",
+        "Desc":"Fresh Grilled Sausages",
+        "Price":"12.99"
+    },
+    {
+        "ID": 15,
+        "loc":"images/15.jpg",
+        "Category":"Meat",
+        "Name":"Chiken DrumSticks",
+        "Desc":"Fresh Grilled Chicken Drum Sticks",
+        "Price":"13.99"
+    }
+]

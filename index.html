@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12">
+            <input type="text" id="search" class="form-control" placeholder="Search menu">
+            <button id="viewCartBtn" class="btn btn-primary">View Cart</button>
+            </div>    
+                
+        </div>
+
+        <div id="categories" class="row text-center">
+            <h1><strong>Categories</strong></h1>
+            <h3><strong id="Category">All</strong></h3>
+            <button class="btn btn-default categoryButton" id="all">All</button>
+            <button class="btn btn-default categoryButton" id="Meat">Meat</button>
+            <button class="btn btn-default categoryButton" id="BBQ">BBQ</button>
+            <button class="btn btn-default categoryButton" id="FastFood">FastFood</button>
+            <button class="btn btn-default categoryButton" id="Salad">Salad</button>
+        </div>
+        <div class="row">
+        <div class="col-md-12" id="menuContainer">
+
+        </div>
+        <div class="col-md-3" id="cartWrapper" style="display: none;">
+
+            <div id="cartPanel" class="cartPanel">
+        <h1><strong>Your Desired Items Billing</strong></h1>
+        <ul id="cartItems">
+
+        </ul>
+        <hr>
+        <p><strong>Total: $<span id="totalPrice">0</span></strong></p>
+    <button class="btn btn-danger" onclick="closeCart()">Close</button>
+    </div>
+        </div>
+        </div>
+    </div>
+
+    
+    
+    
+
+
+
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
